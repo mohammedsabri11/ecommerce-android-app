@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layoutDirection="rtl"
+    >
+    <item
+        android:id="@+id/logout"
+        android:orderInCategory="103"
+        android:title="notify"
+
+        android:icon="@drawable/ic_log_out_24dp"
+        app:showAsAction="always" />
+
+    
+   
+</menu>

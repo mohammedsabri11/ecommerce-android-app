@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+    android:background="@drawable/item_border"
+
+    android:layout_marginStart="10dp"
+    android:layout_marginEnd="10dp"
+    android:layout_marginTop="10dp"
+    android:padding="5dp"
+    >
+
+    <!-- ImageVIew to display our Course Image -->
+    <ImageView
+        android:id="@+id/imageViewProductImage"
+        android:layout_width="100dp"
+        android:layout_height="80dp"
+        android:layout_margin="5dp"
+        android:contentDescription="@string/app_name"
+        android:padding="5dp"
+        android:scaleType="fitXY"
+        />
+
+    <!-- Text View to display Course Name -->
+    <TextView
+        android:id="@+id/name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="10dp"
+        android:layout_toEndOf="@id/imageViewProductImage"
+        android:layout_toRightOf="@id/imageViewProductImage"
+        android:layout_toStartOf="@id/delete"
+        android:text="allergy name"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:textStyle="bold"
+
+        />
+
+    <!-- Text VIew to display Course Rating -->
+  
+    <!-- Image used in present in drawable folder -->
+    <TextView
+        android:id="@+id/description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/name"
+        android:layout_marginStart="10dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="12dp"
+        android:layout_toEndOf="@id/imageViewProductImage"
+        android:layout_toRightOf="@id/imageViewProductImage"
+
+        android:drawablePadding="2dp"
+        android:text="hhhhhhhhhhhhhhhhhhhh"
+        />
+    <ImageButton
+        android:id="@+id/delete"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+
+        android:layout_marginStart="10dp"
+android:layout_alignParentEnd="true"
+
+        android:background="@drawable/ic_delete_black_24dp"
+
+        android:drawablePadding="2dp"
+        android:layout_below="@id/description"
+        android:layout_marginTop="7dp"
+       android:layout_alignParentTop="true"
+        android:layout_marginEnd="11dp"
+        />
+ 
+</RelativeLayout>
+
+
+
+

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".admin.MainActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="333dp"
+        android:background="@drawable/ab_gradient"
+        android:theme="@style/AppTheme.AppBarOverlay">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+          
+            app:popupTheme="@style/AppTheme.PopupOverlay" />
+     
+
+    </com.google.android.material.appbar.AppBarLayout>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="155dp"
+        android:layout_marginEnd="33dp"
+        android:layout_marginStart="33dp"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:gravity="center"
+        android:background="@drawable/menu_style">
+        <ImageView
+            android:id="@+id/img_logo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/logo2"
+            />
+
+        <TextView
+            android:id="@+id/txt_version"
+            android:text="@string/wlcOME_APP5"
+            android:textColor="@color/black"
+            android:layout_below="@+id/img_logo"
+            android:paddingBottom="10dp"
+            android:textSize="31sp"
+            android:textStyle="bold"
+            android:layout_marginTop="15dp"
+            android:paddingTop="15dp"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+       
+        android:layout_below="@id/txt_version"
+  android:padding="15dp"
+        android:layout_marginBottom="15dp"
+      android:layout_centerInParent="true"
+        android:background="@drawable/menu_style">
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/navigation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="0dp"
+            android:layout_marginEnd="0dp"
+            android:background="?android:attr/windowBackground"
+         
+            app:menu="@menu/navigation" />
+
+        <ImageButton
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:background="@drawable/ic_search"
+            android:layout_marginStart="44dp"
+            android:backgroundTint="@color/slv"
+          />
+       
+        <ImageButton
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:background="@drawable/ic_scan"
+            android:id="@+id/scan"
+            android:backgroundTint="@color/slv"
+            android:layout_marginStart="44dp"
+          />
+        <ImageButton
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:id="@+id/help"
+            android:layout_marginStart="44dp"
+       android:layout_marginEnd="44dp"
+            android:backgroundTint="@color/slv"
+            android:background="@drawable/ic_live_help_black_24dp"
+            />
+    </LinearLayout>    </RelativeLayout>
+    <include layout="@layout/content_main" />
+
+    
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center"
+        android:paddingTop="16dp"
+        >
+    <ScrollView
+        android:layout_width="match_parent"
+      
+        android:layout_height="match_parent">
+    <LinearLayout
+        
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:orientation="vertical"
+        >
+
+       
+       
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="0dp"
+        android:gravity="center"
+       
+        android:textSize="16sp"
+     
+        android:text="@string/add_new_product" />
+        <TextView
+            android:id="@+id/textViewProductName"
+            style="@style/textView"
+            android:text=    "@string/commponent_name"
+           
+
+            />
+    <EditText
+        android:id="@+id/editTextProductName"
+        style="@style/editTextProduct"
+        android:hint="@string/commponent_name"
+        android:inputType="text"
+        android:layout_below="@id/textViewProductName"
+      />
+        <TextView
+            android:id="@+id/textViewSerialNumber"
+            style="@style/textView"
+            android:text=    "@string/Serial_Number"
+            android:layout_below="@+id/editTextProductName"
+
+            />
+
+        <EditText
+            android:id="@+id/editTextSerial"
+            style="@style/editTextProduct"
+            android:hint=    "@string/Serial_Number"
+           android:inputType="text"
+             />
+        <TextView
+            android:id="@+id/textViewDescription"
+            style="@style/textView"
+            android:text=    "@string/commponent_desc"
+           
+            />
+    <EditText
+        android:id="@+id/editTextDescription"
+        style="@style/editTextProduct"
+        android:hint=    "@string/commponent_desc"
+          android:minHeight="100dp"
+     android:gravity="top"
+      android:inputType="textMultiLine"
+     />
+        <TextView
+            android:id="@+id/textViewAlternativeProduct"
+            style="@style/textView"
+            android:text=    "@string/product_alternative_2"
+         
+            />
+        <Spinner
+            android:id="@+id/spinnerAlternativeProducts"
+
+            android:layout_width="match_parent"
+
+
+            android:spinnerMode="dropdown"
+            android:popupBackground="#dfffffff"
+            android:maxLines="1"
+            android:layout_height="wrap_content"
+            android:background="@drawable/spinner_border"
+tools:listitem="@layout/simple_spinner_dropdown_item"
+            android:layout_marginTop="5dp"
+            />
+        <TextView
+            android:id="@+id/textViewImageProduct"
+            style="@style/textView"
+            android:text=    "@string/product_image"
+         
+            />
+        <RelativeLayout
+
+             android:id="@+id/ll"
+            android:background="@android:color/transparent"
+            android:layout_width="match_parent"
+            android:layout_height="130dp"
+            android:layout_marginStart="11dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="16dp"
+            >
+            <ImageView
+                android:id="@+id/imageViewSite"
+                android:layout_margin="13dp"
+                android:contentDescription="@string/error_select_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/photo_placeholder"/>
+
+            <ImageView
+                android:id="@+id/buttonChooseImage"
+                android:layout_width="40dp"
+                android:contentDescription="@string/error_select_image"
+
+                android:layout_height="40dp"
+                android:layout_marginTop="13dp"
+                android:layout_alignParentBottom="true"
+                android:layout_alignParentEnd="true"
+                android:src="@drawable/ic_add_circle_outline_black_24dp"  />
+        </RelativeLayout>
+    
+    <Button
+        android:id="@+id/buttonSave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+      
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:layout_marginBottom="30dp"
+        android:layout_marginTop="40dp"
+       
+        android:textSize="16sp"
+        android:paddingEnd="36dp"
+       android:paddingStart="36dp"
+      android:textColor="@color/white"
+        android:background="@drawable/button_background"
+        android:text="@string/save" />
+    </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
+
+

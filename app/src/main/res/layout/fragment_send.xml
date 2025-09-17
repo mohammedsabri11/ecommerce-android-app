@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+
+    android:paddingTop="16dp"
+    >
+    <ScrollView
+        android:layout_width="match_parent"
+
+        android:layout_height="match_parent">
+        <RelativeLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+
+            >
+         
+
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+            
+                android:layout_marginStart="0dp"
+                android:gravity="center"
+                android:layout_centerHorizontal="true"
+                android:textSize="16sp"
+android:layout_marginBottom="20dp"
+                android:textColor="#68686b"
+                android:text="@string/title_Quer_send" />
+            <TextView
+                android:id="@+id/textViewlabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:textColor="#5a5a5b"
+                android:layout_marginStart="3dp"
+               android:layout_marginBottom="6dp"
+                android:layout_centerHorizontal="true"
+           
+                android:layout_below="@id/textView"
+                android:text=    "@string/message"
+                />
+
+            <EditText
+                android:id="@+id/editTextMessage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="100dp"
+                android:inputType="text"
+                android:background="@drawable/et_style"
+                android:hint=    "@string/message_details"
+                android:layout_below="@id/textViewlabel"
+             
+             android:gravity="top"
+                android:padding="10dp"  />
+
+           
+
+
+
+            <ImageView
+                android:id="@+id/imageViewSite"
+                android:layout_width="170dp"
+                android:layout_height="100dp"
+                android:layout_alignParentEnd="true"
+                android:layout_below="@+id/editTextMessage"
+                android:layout_toEndOf="@id/buttonChooseImage"
+                android:layout_marginTop="20dp"
+                android:src="@drawable/baseline_cloud_upload_24" />
+            <Button
+                android:id="@+id/buttonChooseImage"
+                android:layout_width="140dp"
+                android:layout_height="wrap_content"
+                android:radius="15dp"
+                android:layout_below="@+id/editTextMessage"
+                android:layout_marginTop="40dp"
+
+
+
+                android:textSize="16sp"
+                android:layout_alignParentStart="true"
+                android:text="@string/Browse_Image" />
+
+            <Button
+                android:id="@+id/buttonSave"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+              
+                android:layout_marginBottom="30dp"
+                android:layout_marginTop="50dp"
+                android:layout_below="@+id/buttonChooseImage"
+                android:layout_centerHorizontal="true"
+                android:textSize="16sp"
+                android:paddingStart="25dp"
+                android:paddingEnd="25dp"
+                android:textColor="@color/white"
+                android:background="@drawable/button_background3"
+                android:text="@string/title_send" />
+        </RelativeLayout>
+    </ScrollView>
+
+</LinearLayout>
+
+

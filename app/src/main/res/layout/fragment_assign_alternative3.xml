@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    android:paddingTop="16dp"
+    >
+    <ScrollView
+        android:layout_width="match_parent"
+
+        android:layout_height="match_parent">
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:orientation="vertical"
+            >
+
+
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="0dp"
+                android:gravity="center"
+                android:layout_centerHorizontal="true"
+                android:textSize="16sp"
+
+                android:text="@string/Product_Alternative_details" />
+            
+            <TextView
+                android:id="@+id/textViewProductName"
+                style="@style/textView"
+                android:text=    "@string/commponent_name"
+                android:layout_below="@+id/textView"
+
+                />
+            <EditText
+                android:id="@+id/editTextProductName"
+                style="@style/editTextProduct"
+                android:hint="@string/commponent_name"
+
+                android:layout_below="@id/textViewProductName"
+                />
+            <TextView
+                android:id="@+id/textViewSerialNumber"
+                style="@style/textView"
+                android:text=    "@string/Serial_Number"
+                android:layout_below="@+id/editTextProductName"
+
+                />
+
+            <EditText
+                android:id="@+id/editTextSerialNumber"
+                style="@style/editTextProduct"
+                android:hint=    "@string/Serial_Number"
+                android:layout_below="@+id/textViewSerialNumber"
+
+                />
+            <TextView
+                android:id="@+id/textViewDescription"
+                style="@style/textView"
+                android:text=    "@string/commponent_desc"
+                android:layout_below="@+id/editTextSerialNumber"
+
+                />
+            <EditText
+                android:id="@+id/editTextDescription"
+                style="@style/editTextProduct"
+                android:hint=    "@string/commponent_desc"
+                android:layout_below="@+id/textViewDescription"
+                android:minHeight="100dp"
+                android:gravity="top"
+                android:inputType="textMultiLine"
+                />
+        
+            <TextView
+                android:id="@+id/textViewImageProduct"
+                style="@style/textView"
+                android:text=    "@string/product_image"
+                android:layout_below="@+id/editTextDescription"
+
+                />
+            <RelativeLayout
+
+                android:layout_below="@id/editTextDescription"
+                android:id="@+id/ll"
+                android:background="@android:color/transparent"
+                android:layout_width="match_parent"
+                android:layout_height="130dp"
+                android:layout_marginStart="11dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="16dp"
+                >
+                <ImageView
+                    android:id="@+id/imageViewSite"
+                    android:layout_margin="13dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/photo_placeholder"/>
+
+                <ImageView
+                    android:id="@+id/buttonChooseImage"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="13dp"
+                    android:layout_alignParentBottom="true"
+                    android:layout_alignParentEnd="true"
+                    android:src="@drawable/ic_add_circle_outline_black_24dp"  />
+            </RelativeLayout>
+
+            <Button
+                android:id="@+id/buttonSave"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="30dp"
+                android:layout_marginBottom="30dp"
+                android:layout_marginTop="30dp"
+              
+                android:layout_centerHorizontal="true"
+                android:textSize="16sp"
+                android:paddingEnd="36dp"
+                android:paddingStart="36dp"
+                android:textColor="@color/white"
+                android:background="@drawable/button_background"
+                android:text="@string/save" />
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
+
+

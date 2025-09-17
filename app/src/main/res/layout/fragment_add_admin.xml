@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:background="@color/white"
+  
+    android:padding="15dp"
+
+    tools:context=".user.SignUpActivity">
+    <ScrollView
+        android:layout_width="match_parent"
+
+        android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_alignParentBottom="true"
+        android:gravity="bottom"
+        android:layout_marginStart="11dp"
+        android:layout_marginEnd="11dp"
+        android:layout_marginTop="22dp"
+        >
+   
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:layout_marginBottom="15dp"
+   android:gravity="center"
+        android:textSize="20dp"
+        android:textColor="@color/black"
+        android:text="@string/add_admin" />
+    <EditText
+        android:id="@+id/editTextFName"
+        style="@style/editText"
+      
+        android:hint="@string/f_name"
+        android:inputType="textPersonName"
+
+  />
+        <EditText
+            android:id="@+id/editTextLName"
+            style="@style/editText"
+            android:hint="@string/l_name"
+            android:inputType="textPersonName"
+
+            />
+   
+    <EditText
+        android:id="@+id/editTextEmail"
+        style="@style/editText"
+        android:hint="@string/email"
+        android:inputType="textEmailAddress"
+
+  
+        />
+     
+    <EditText
+        android:id="@+id/editTextPassword"
+        style="@style/editText"
+        android:hint="@string/password"
+
+        android:inputType="textPassword"
+        />
+
+        <EditText
+            android:id="@+id/editTextConfirmPassword"
+            style="@style/editText"
+            android:hint="@string/password_confirm"
+            android:inputType="textPassword"
+
+         />
+
+  
+
+
+    <Button
+        android:id="@+id/buttonRegister"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:radius="15dp"
+        android:layout_marginTop="35dp"
+        android:textColor="@color/white"
+        android:background="@drawable/button_background"
+     android:layout_gravity="center"
+        android:paddingEnd="35dp"
+        android:paddingStart="35dp"
+        android:textSize="16sp"
+        android:text="@string/add_admin" 
+      
+        />
+
+  
+</LinearLayout>
+    </ScrollView>
+</RelativeLayout>
+
+

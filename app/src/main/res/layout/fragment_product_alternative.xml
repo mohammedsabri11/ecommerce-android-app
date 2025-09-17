@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    >
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:background="@drawable/item_border_higlit"
+ 
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="10dp"
+        android:padding="5dp"
+        >
+
+        <!-- ImageVIew to display our Course Image -->
+        <ImageView
+            android:id="@+id/imageViewProductImage"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_margin="5dp"
+            android:contentDescription="@string/app_name"
+            android:padding="5dp"
+            android:scaleType="fitXY"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentStart="true"
+         
+            />
+        <TextView
+          android:id="@+id/name_title"
+            android:layout_width="130dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_below="@id/imageViewProductImage"
+            android:layout_marginTop="10dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:layout_alignParentStart="true"
+
+            android:text="@string/product_name"
+       
+            android:textSize="14sp"
+            android:textStyle="bold"
+
+            />
+        <!-- Text View to display Course Name -->
+        <TextView
+            android:id="@+id/name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+       android:layout_below="@id/imageViewProductImage"
+            android:layout_marginTop="10dp"
+     
+            android:paddingEnd="10dp"
+           android:layout_toEndOf="@id/name_title"
+           android:layout_alignParentEnd="true"
+            
+            android:text="@string/product_name"
+            android:textColor="@color/black"
+       
+          
+
+            />
+
+        <!-- Text VIew to display Course Rating -->
+        <TextView
+            android:id="@+id/description_title"
+            android:layout_width="130dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_below="@id/name_title"
+            android:layout_marginTop="10dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:layout_alignParentStart="true"
+           
+            android:text="@string/description"
+          
+            android:textSize="14sp"
+            android:textStyle="bold"
+
+            />
+        <!-- Image used in present in drawable folder -->
+        <TextView
+            android:id="@+id/description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/name"
+            android:layout_marginStart="2dp"
+            android:layout_alignParentEnd="true"
+      
+            android:layout_marginTop="12dp"
+            android:layout_toEndOf="@id/description_title"
+
+           
+           
+            android:paddingEnd="10dp"
+            android:layout_marginBottom="10dp"
+            android:text="@string/description"
+            />
+  
+
+    </RelativeLayout>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:background="@drawable/item_border_higlit"
+
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="10dp"
+        android:padding="5dp"
+        >
+    <TextView
+     
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+    
+        android:layout_marginStart="10dp"
+  android:layout_marginEnd="10dp"
+        android:layout_marginTop="12dp"
+    android:gravity="center"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorPrimaryDark"
+android:background="@drawable/item_border"
+        android:padding="5dp"
+        android:text="@string/product_alternative_2"
+        android:layout_toStartOf="@id/imageButtonAdd"
+        />
+        <ImageButton
+            android:id="@+id/imageButtonAdd"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+           
+            android:layout_marginStart="10dp"
+            android:layout_alignParentEnd="true"
+
+            android:background="@drawable/ic_library_add_black_24dp"
+
+            android:drawablePadding="2dp"
+
+            android:layout_marginTop="7dp"
+
+            android:layout_marginEnd="11dp"
+            android:contentDescription="@string/todo" />
+    </RelativeLayout>
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/empty_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:visibility="gone"
+            android:text="@string/no_data_available" />
+        <!--recycler view for displaying our list of data
+            and we are making nested scroll for our
+            recycler view as false-->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_product_alternative"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+         
+            android:layout_marginTop="5dp"
+            tools:listitem="@layout/product_alternative_item" />
+
+        <!--we are adding progress bar
+            for the purpose of loading-->
+        <ProgressBar
+            android:id="@+id/idPBLoading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+</LinearLayout>
